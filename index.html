@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BMI-Calculator</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="bmi.js" defer></script>
+  </head>
+  <body>
+    <main id="main">
+      <div class="calculator">
+        <h1>data:</h1>
+        <div class="input-container">
+          <label for="gender">Gender</label>
+          <select id="gender" name="gender">
+            <option value="" disabled selected>Select your Gender</optionactive>
+            <option value="male">Male</option>
+            <option value="Female">Female</option>
+            <option value="Others">Others</option>
+          </select>
+
+          <label for="name">Name</label>
+          <input type="text" id="name" />
+
+          <label for="height">Height(cm)</label>
+          <input type="number" id="height" />
+
+          <label for="weight">Weight(kg)</label>
+          <input type="number" id="weight" />
+          <button class="cal-btn">Calculate</button>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
